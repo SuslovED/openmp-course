@@ -1,0 +1,81 @@
+program,requested_threads,n,rep,warnings,status,result,first_summary
+hunt1,2,120,1,2,-6,0.090009235885760,SUMMARY: ThreadSanitizer: data race (build/hunt1_tsan:arm64+0x1000009c8) in main.omp_outlined+0x168
+hunt1,2,300,2,2,-6,0.090009235174954,SUMMARY: ThreadSanitizer: data race (build/hunt1_tsan:arm64+0x1000009c8) in main.omp_outlined+0x168
+hunt1,2,1200,3,2,-6,0.090009235156345,SUMMARY: ThreadSanitizer: data race (build/hunt1_tsan:arm64+0x1000009c8) in main.omp_outlined+0x168
+hunt1,2,10000,4,2,-6,0.090009235156273,SUMMARY: ThreadSanitizer: data race (build/hunt1_tsan:arm64+0x1000009c8) in main.omp_outlined+0x168
+hunt1,2,100000,5,2,-6,0.090009235156276,SUMMARY: ThreadSanitizer: data race (build/hunt1_tsan:arm64+0x1000009c8) in main.omp_outlined+0x168
+hunt1,4,120,1,2,-6,0.090009235885760,SUMMARY: ThreadSanitizer: data race (build/hunt1_tsan:arm64+0x1000009c8) in main.omp_outlined+0x168
+hunt1,4,300,2,2,-6,0.090009235174954,SUMMARY: ThreadSanitizer: data race (build/hunt1_tsan:arm64+0x1000009c8) in main.omp_outlined+0x168
+hunt1,4,1200,3,2,-6,0.090009235156345,SUMMARY: ThreadSanitizer: data race (build/hunt1_tsan:arm64+0x1000009c8) in main.omp_outlined+0x168
+hunt1,4,10000,4,2,-6,0.090009235156272,SUMMARY: ThreadSanitizer: data race (build/hunt1_tsan:arm64+0x1000009c8) in main.omp_outlined+0x168
+hunt1,4,100000,5,2,-6,0.090009235156276,SUMMARY: ThreadSanitizer: data race (build/hunt1_tsan:arm64+0x1000009c8) in main.omp_outlined+0x168
+hunt2,2,120,1,0,0,0.79166667,
+hunt2,2,300,2,0,0,0.78666667,
+hunt2,2,1200,3,0,0,0.74666667,
+hunt2,2,10000,4,0,0,0.74150000,
+hunt2,2,100000,5,0,0,0.74469000,
+hunt2,4,120,1,0,0,0.79166667,
+hunt2,4,300,2,0,0,0.78666667,
+hunt2,4,1200,3,0,0,0.74833333,
+hunt2,4,10000,4,0,0,0.74100000,
+hunt2,4,100000,5,0,0,0.74326000,
+hunt3,2,120,1,0,0,119,
+hunt3,2,300,2,0,0,299,
+hunt3,2,1200,3,0,0,1199,
+hunt3,2,10000,4,0,0,9999,
+hunt3,2,100000,5,0,0,99999,
+hunt3,4,120,1,0,0,119,
+hunt3,4,300,2,0,0,299,
+hunt3,4,1200,3,0,0,1199,
+hunt3,4,10000,4,0,0,9999,
+hunt3,4,100000,5,0,0,99999,
+hunt4,2,120,1,2,-6,0.0000000000,SUMMARY: ThreadSanitizer: data race (build/hunt4_tsan:arm64+0x10000098c) in main.omp_outlined+0x188
+hunt4,2,300,2,2,-6,0.0000000000,SUMMARY: ThreadSanitizer: data race (build/hunt4_tsan:arm64+0x10000098c) in main.omp_outlined+0x188
+hunt4,2,1200,3,2,-6,0.0000000000,SUMMARY: ThreadSanitizer: data race (build/hunt4_tsan:arm64+0x10000098c) in main.omp_outlined+0x188
+hunt4,2,10000,4,2,-6,2.5919671693,SUMMARY: ThreadSanitizer: data race (build/hunt4_tsan:arm64+0x100000888) in main.omp_outlined+0x84
+hunt4,2,100000,5,2,-6,2.5006896715,SUMMARY: ThreadSanitizer: data race (build/hunt4_tsan:arm64+0x100000888) in main.omp_outlined+0x84
+hunt4,4,120,1,2,-6,0.0000000000,SUMMARY: ThreadSanitizer: data race (build/hunt4_tsan:arm64+0x10000098c) in main.omp_outlined+0x188
+hunt4,4,300,2,2,-6,0.0000000000,SUMMARY: ThreadSanitizer: data race (build/hunt4_tsan:arm64+0x10000098c) in main.omp_outlined+0x188
+hunt4,4,1200,3,2,-6,0.0000000000,SUMMARY: ThreadSanitizer: data race (build/hunt4_tsan:arm64+0x10000098c) in main.omp_outlined+0x188
+hunt4,4,10000,4,3,-6,3.8879507540,SUMMARY: ThreadSanitizer: data race (build/hunt4_tsan:arm64+0x1000009a0) in main.omp_outlined+0x19c
+hunt4,4,100000,5,2,-6,3.7510345072,SUMMARY: ThreadSanitizer: data race (build/hunt4_tsan:arm64+0x100000888) in main.omp_outlined+0x84
+hunt5,2,120,1,2,-6,5.629383e+00,SUMMARY: ThreadSanitizer: data race (build/hunt5_tsan:arm64+0x10000093c) in main.omp_outlined+0x128
+hunt5,2,300,2,2,-6,1.426295e+01,SUMMARY: ThreadSanitizer: data race (build/hunt5_tsan:arm64+0x10000093c) in main.omp_outlined+0x128
+hunt5,2,1200,3,2,-6,1.159335e-05,SUMMARY: ThreadSanitizer: data race (build/hunt5_tsan:arm64+0x100000a44) in main.omp_outlined+0x230
+hunt5,2,10000,4,2,-6,1.667003e-07,SUMMARY: ThreadSanitizer: data race (build/hunt5_tsan:arm64+0x100000a50) in main.omp_outlined+0x23c
+hunt5,2,100000,5,2,-6,1.670505e-09,SUMMARY: ThreadSanitizer: data race (build/hunt5_tsan:arm64+0x100000a50) in main.omp_outlined+0x23c
+hunt5,4,120,1,2,-6,3.459092e+00,SUMMARY: ThreadSanitizer: data race (build/hunt5_tsan:arm64+0x10000093c) in main.omp_outlined+0x128
+hunt5,4,300,2,2,-6,1.397922e+01,SUMMARY: ThreadSanitizer: data race (build/hunt5_tsan:arm64+0x10000093c) in main.omp_outlined+0x128
+hunt5,4,1200,3,2,-6,5.618964e+01,SUMMARY: ThreadSanitizer: data race (build/hunt5_tsan:arm64+0x10000093c) in main.omp_outlined+0x128
+hunt5,4,10000,4,3,-6,4.689097e+02,SUMMARY: ThreadSanitizer: data race (build/hunt5_tsan:arm64+0x100000a44) in main.omp_outlined+0x230
+hunt5,4,100000,5,3,-6,4.689910e+03,SUMMARY: ThreadSanitizer: data race (build/hunt5_tsan:arm64+0x100000a44) in main.omp_outlined+0x230
+hunt6,2,120,1,2,-6,6.213031042708e+03,SUMMARY: ThreadSanitizer: data race (build/hunt6_tsan:arm64+0x100000990) in main.omp_outlined+0xf8
+hunt6,2,300,2,2,-6,1.870702341799e+04,SUMMARY: ThreadSanitizer: data race (build/hunt6_tsan:arm64+0x100000990) in main.omp_outlined+0xf8
+hunt6,2,1200,3,2,-6,3.596270230591e+04,SUMMARY: ThreadSanitizer: data race (build/hunt6_tsan:arm64+0x100000990) in main.omp_outlined+0xf8
+hunt6,2,10000,4,2,-6,2.972042795202e+05,SUMMARY: ThreadSanitizer: data race (build/hunt6_tsan:arm64+0x1000009c4) in main.omp_outlined+0x12c
+hunt6,2,100000,5,0,0,2.972837092728e+06,
+hunt6,4,120,1,2,-6,6.214093260175e+03,SUMMARY: ThreadSanitizer: data race (build/hunt6_tsan:arm64+0x100000990) in main.omp_outlined+0xf8
+hunt6,4,300,2,2,-6,1.869857674506e+04,SUMMARY: ThreadSanitizer: data race (build/hunt6_tsan:arm64+0x100000990) in main.omp_outlined+0xf8
+hunt6,4,1200,3,2,-6,3.595929093822e+04,SUMMARY: ThreadSanitizer: data race (build/hunt6_tsan:arm64+0x100000990) in main.omp_outlined+0xf8
+hunt6,4,10000,4,2,-6,2.971984175748e+05,SUMMARY: ThreadSanitizer: data race (build/hunt6_tsan:arm64+0x100000990) in main.omp_outlined+0xf8
+hunt6,4,100000,5,4,-6,2.972833268826e+06,SUMMARY: ThreadSanitizer: data race (build/hunt6_tsan:arm64+0x1000009c4) in main.omp_outlined+0x12c
+hunt7,2,120,1,2,-6,7140.0,SUMMARY: ThreadSanitizer: data race (build/hunt7_tsan:arm64+0x1000008a4) in main.omp_outlined+0xdc
+hunt7,2,300,2,2,-6,44850.0,SUMMARY: ThreadSanitizer: data race (build/hunt7_tsan:arm64+0x1000008a4) in main.omp_outlined+0xdc
+hunt7,2,1200,3,2,-6,719400.0,SUMMARY: ThreadSanitizer: data race (build/hunt7_tsan:arm64+0x1000008a4) in main.omp_outlined+0xdc
+hunt7,2,10000,4,2,-6,49995000.0,SUMMARY: ThreadSanitizer: data race (build/hunt7_tsan:arm64+0x10000086c) in main.omp_outlined+0xa4
+hunt7,2,100000,5,1,-6,4999950000.0,SUMMARY: ThreadSanitizer: data race (build/hunt7_tsan:arm64+0x10000086c) in main.omp_outlined+0xa4
+hunt7,4,120,1,2,-6,7140.0,SUMMARY: ThreadSanitizer: data race (build/hunt7_tsan:arm64+0x1000008a4) in main.omp_outlined+0xdc
+hunt7,4,300,2,2,-6,44850.0,SUMMARY: ThreadSanitizer: data race (build/hunt7_tsan:arm64+0x1000008a4) in main.omp_outlined+0xdc
+hunt7,4,1200,3,2,-6,719400.0,SUMMARY: ThreadSanitizer: data race (build/hunt7_tsan:arm64+0x1000008a4) in main.omp_outlined+0xdc
+hunt7,4,10000,4,2,-6,49995000.0,SUMMARY: ThreadSanitizer: data race (build/hunt7_tsan:arm64+0x10000086c) in main.omp_outlined+0xa4
+hunt7,4,100000,5,1,-6,4999950000.0,SUMMARY: ThreadSanitizer: data race (build/hunt7_tsan:arm64+0x10000086c) in main.omp_outlined+0xa4
+hunt8,2,120,1,0,0,3.5355339059,
+hunt8,2,300,2,0,0,3.5355339059,
+hunt8,2,1200,3,0,0,3.5355339059,
+hunt8,2,10000,4,0,0,3.5355339059,
+hunt8,2,100000,5,0,0,3.5355339059,
+hunt8,4,120,1,0,0,3.5355339059,
+hunt8,4,300,2,0,0,3.5355339059,
+hunt8,4,1200,3,0,0,3.5355339059,
+hunt8,4,10000,4,0,0,3.5355339059,
+hunt8,4,100000,5,0,0,3.5355339059,
