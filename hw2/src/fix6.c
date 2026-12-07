@@ -13,30 +13,24 @@ int main(int argc, char **argv)
 
     const long block_size = 4096;
     long blocks = n > 2 ? (n - 3) / block_size + 1 : 0;
-    size_t stride = (size_t)blocks + 1;
-    size_t rows = sweeps > 0 ? (size_t)sweeps + 1 : 1;
-    char *done = calloc(rows * stride, 1);
-    if (!done) {
-        free(u);
-        return 1;
-    }
-
     double t0 = omp_get_wtime();
-    #pragma omp parallel
-    #pragma omp single
-    {
-        for (int s = 0; s < sweeps; s++) {
-            for (long block = 1; block <= blocks; block++) {
-                size_t row = (size_t)(s + 1) * stride;
-                size_t current = row + block;
-                size_t prev_right = current - stride + (block < blocks);
-                long begin = 1 + (block - 1) * block_size;
+    if (blocks > 0 && sweeps > 0) {
+        long last_wave = 2L * (sweeps - 1) + blocks - 1;
+        #pragma omp parallel
+        for (long wave = 0; wave <= last_wave; wave++) {
+            long first_sweep = wave >= blocks ? (wave - blocks + 2) / 2 : 0;
+            long last_sweep = wave / 2 < sweeps ? wave / 2 : sweeps - 1;
+
+            /* Для w = 2*s + block левый блок текущего прохода и правый
+               блок предыдущего прохода лежат в волне w-1. Барьер
+               после omp for завершает обе зависимости. */
+            #pragma omp for schedule(static)
+            for (long s = first_sweep; s <= last_sweep; s++) {
+                long block = wave - 2 * s;
+                long begin = 1 + block * block_size;
                 long end = begin + block_size;
                 if (end > n - 1) end = n - 1;
 
-                /* Слева нужны новые значения, справа — значения прошлого прохода. */
-                #pragma omp task depend(in : done[current - 1], done[prev_right]) \
-                                 depend(out : done[current])
                 for (long i = begin; i < end; i++)
                     u[i] = 0.25 * u[i - 1] + 0.5 * u[i] + 0.25 * u[i + 1];
             }
@@ -47,7 +41,6 @@ int main(int argc, char **argv)
     double cs = 0.0;
     for (long i = 0; i < n; i++) cs += u[i] * (double)(i % 100);
     printf("контрольная сумма %.12e\nRESULT %.12e\nTIME %.6f\n", cs, cs, t1 - t0);
-    free(done);
     free(u);
     return 0;
 }
