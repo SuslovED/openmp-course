@@ -1,0 +1,47 @@
+{
+  "created": "2026-12-08T00:04:51",
+  "hostname": "MacBook-Air-Egor-3.local",
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "processor": "arm",
+  "cpu_count_logical": 8,
+  "python": "3.14.7",
+  "cmd": "./build/cic 14 {method} {n}",
+  "threads": [
+    1,
+    8
+  ],
+  "set": {
+    "method": [
+      "seq",
+      "atomic",
+      "private",
+      "reduction"
+    ],
+    "n": [
+      "500000"
+    ]
+  },
+  "env_sweep": {},
+  "repeat": 5,
+  "warmup": 1,
+  "omp_env": {
+    "OMP_PROC_BIND": "false",
+    "OMP_DYNAMIC": "false",
+    "OMP_STACKSIZE": "64M"
+  },
+  "argv": [
+    "../tools/bench.py",
+    "--cmd",
+    "./build/cic 14 {method} {n}",
+    "--threads",
+    "1,8",
+    "--set",
+    "method=seq,atomic,private,reduction",
+    "--set",
+    "n=500000",
+    "--repeat",
+    "5",
+    "--out",
+    "results/variant14.csv"
+  ]
+}

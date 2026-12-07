@@ -1,0 +1,47 @@
+{
+  "created": "2026-12-08T00:04:00",
+  "hostname": "MacBook-Air-Egor-3.local",
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "processor": "arm",
+  "cpu_count_logical": 8,
+  "python": "3.14.7",
+  "cmd": "./build/heat 13 B strong 50",
+  "threads": [
+    1,
+    2,
+    4,
+    8
+  ],
+  "set": {},
+  "env_sweep": {
+    "OMP_PROC_BIND": [
+      "false",
+      "close",
+      "spread"
+    ],
+    "OMP_PLACES": [
+      "cores"
+    ]
+  },
+  "repeat": 5,
+  "warmup": 1,
+  "omp_env": {
+    "OMP_PROC_BIND": "false",
+    "OMP_DYNAMIC": "false"
+  },
+  "argv": [
+    "../tools/bench.py",
+    "--cmd",
+    "./build/heat 13 B strong 50",
+    "--threads",
+    "1,2,4,8",
+    "--env",
+    "OMP_PROC_BIND=false;close;spread",
+    "--env",
+    "OMP_PLACES=cores",
+    "--repeat",
+    "5",
+    "--out",
+    "results/bind.csv"
+  ]
+}
